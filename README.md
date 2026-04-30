@@ -1,4 +1,4 @@
-Human Resource Information System
+Human Resource Information System (HRIS)
 ==================================
 
 Human Resource Information System(HRIS) is a software that enables organisations to collect,
